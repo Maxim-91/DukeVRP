@@ -108,8 +108,8 @@ public class FlyCamera : MonoBehaviour {
 
     
   
-        transform.position += transform.forward * (normalSpeed * speedFactor) * Input.GetAxis("Verticala") * Time.deltaTime;
-        transform.position += transform.right * (normalSpeed * speedFactor) * Input.GetAxis("Horizontala") * Time.deltaTime;
+        transform.position += transform.forward * (normalSpeed * speedFactor) * Input.GetAxis("KeyVertical") * Time.deltaTime;
+        transform.position += transform.right * (normalSpeed * speedFactor) * Input.GetAxis("KeyHorizontal") * Time.deltaTime;
       
         if (Input.GetKey(KeyCode.Q))
             transform.position += transform.up * ySpeed * Time.deltaTime;

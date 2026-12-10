@@ -59,8 +59,8 @@ public class VR_InfoElement : MonoBehaviour
 
     private void Start()
     {
-        VRHead = GameObject.Find("/Func/Player/Player (VR)/Head").transform;
-        DesktopHead = GameObject.Find("/Func/Player/Player (Desktop)/Desktop Camera").transform;
+        //VRHead = GameObject.Find("/Func/Player/Player (VR)/Head").transform;
+        //DesktopHead = GameObject.Find("/Func/Player/Player (Desktop)/Desktop Camera").transform;
         //InfoText = GameObject.Find("/InfoBall/Visuals/InfoLine/Root/End/Length/InfoText").GetComponent<TextMeshPro>();
 
 
