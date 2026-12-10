@@ -13939,13 +13939,16 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5184f1c8081cb3a42b461d9222c3be4a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  movementSpeed: 3
+  movementSpeed: 5
   orientation: {fileID: 1405528517}
   groundDrag: 10
   playerHeight: 1.8
   groundLayer:
     serializedVersion: 2
     m_Bits: 16384
+  jumpForce: 20
+  airMultiplier: 0.5
+  jumpCoolDown: 1
 --- !u!54 &334749364
 Rigidbody:
   m_ObjectHideFlags: 0
@@ -26789,8 +26792,8 @@ Transform:
   m_GameObject: {fileID: 764609665}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0.54, z: 0}
-  m_LocalScale: {x: 0.5, y: 0.5, z: 0.5}
+  m_LocalPosition: {x: 0, y: 0.205, z: 0}
+  m_LocalScale: {x: 0.4, y: 0.4, z: 0.4}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 334749362}
